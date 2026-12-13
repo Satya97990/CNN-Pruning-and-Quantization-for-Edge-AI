@@ -1,0 +1,15 @@
+# Models and checkpoints created when the notebook runs
+saved_models/
+*.keras
+*.tflite
+*.h5
+*.weights.h5
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db

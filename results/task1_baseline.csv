@@ -1,0 +1,4 @@
+model,accuracy_pct,params,size_mb,flops_m,macs_m,batch32_latency_ms,per_sample_latency_ms
+MobileNetV2,92.47,2261827,14.76,305.76,152.88,78.44,2.45
+VGG16,97.31,14716227,159.77,15669.88,7834.94,113.12,3.54
+ResNet50,82.53,23593859,124.70,3943.82,1971.91,104.96,3.28
