@@ -2,7 +2,7 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Satya97990/CNN-Pruning-and-Quantization-for-Edge-AI/blob/main/Assignment3_Pruning_Edge_AI.ipynb)
 
-> **Coursework note:** This project was done as **Assignment 3 (Pruning)** for the course **CP 330: Edge AI** at the **Indian Institute of Science (IISc), Bangalore**, in 2026. It builds on the quantization work from Assignment 2 ([Quantized-MobileNet-VGG-Benchmarking](https://github.com/Satya97990/Quantized-MobileNet-VGG-Benchmarking)).
+> **Coursework note:** This project was done as **Assignment 3 (Pruning)** for the course **CP 330: Edge AI**, taught by **Prof. Pandarasamy Arjunan**, at the **Indian Institute of Science (IISc), Bangalore**, in 2026. It builds on the quantization work from Assignment 2 ([Quantized-MobileNet-VGG-Benchmarking](https://github.com/Satya97990/Quantized-MobileNet-VGG-Benchmarking)).
 
 This project studies how pruning and quantization change the accuracy, size and speed of three image classifiers: **MobileNetV2**, **VGG16** and **ResNet50**. All three are fine-tuned on the Rock-Paper-Scissors dataset. They are then pruned at 30% to 90% sparsity, fine-tuned again, and converted to FP16 and INT8 TFLite models.
 
